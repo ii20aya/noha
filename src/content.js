@@ -5,7 +5,7 @@ export const wedding = {
   countdownTarget: '2026-12-23T00:00:00+02:00', 
   maxGuests: 5,
   openingAudio: '',
-  zaffaAudio: '/assets/sabry-alek-tal.m4a',
+  zaffaAudio: '/assets/mozart-egyptian-tabla.m4a',
   adultPhoto: '',
   rsvpEndpoint: '/api/rsvp'
 };
