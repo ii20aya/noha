@@ -199,3 +199,12 @@ body:has(#invitation:not([hidden])) .controls button{background:#fff7e7;color:#6
   .family-pair:not(.couple-pair) .family-card{padding-inline:0}
   .family-pair:not(.couple-pair) .family-card + .family-card{border-inline-start:0;border-top:1px solid #b08a5b66;margin-top:18px;padding-top:18px}
 }
+
+.family-card small:not(.family-note){font-size:clamp(23px,6vw,29px);line-height:1.5;color:#795441;margin-bottom:5px}
+.couple-pair > div{min-width:0}
+.couple-pair h2{font-size:clamp(30px,8.6vw,56px);white-space:nowrap}
+[lang=en] .couple-pair h2{font-size:clamp(25px,6vw,43px);white-space:normal;text-wrap:balance}
+@media(max-width:430px){
+  .couple-pair{gap:5px}
+  [lang=en] .couple-pair h2{font-size:clamp(24px,6.5vw,28px)}
+}
